@@ -1,2 +1,3 @@
-# MedShuttle
-A mobile transportation scheduling application for patients with recurring medical appointments.
+# flutter_application_1
+
+A new Flutter project.
